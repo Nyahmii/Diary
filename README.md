@@ -93,6 +93,6 @@ fasm -m 65536 moonlight.asm moonlight
 
 ## License & Credits
 
-* Created by Sarah Zerpa — **[sarahs-spark.com/techwork](https://sarahs-spark.com/techwork)**
+* More projects: **[sarahs-spark.com/techwork](https://sarahs-spark.com/techwork)**
 * Typography uses **EB Garamond** by Georg Duffner under the **SIL Open Font License** (`FONT_LICENSE.txt`).
 * All Mothlight vector artwork and the 16 inline pixel emojis are original assets. Moonlight is a personal fan-themed edition referencing classic 1990s *Sailor Moon* artwork.
